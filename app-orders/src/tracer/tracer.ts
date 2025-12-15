@@ -5,3 +5,4 @@ if (!process.env.OTEL_SERVICE_NAME) {
 }
 
 export const tracer = trace.getTracer(process.env.OTEL_SERVICE_NAME);
+  
